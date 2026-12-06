@@ -27,10 +27,9 @@ Get-FileHash Basking.Log-Setup-0.1.0-beta-x64.exe -Algorithm SHA256
 
 1. Run the installer and follow the wizard.
 2. **SmartScreen** may say “Windows protected your PC” — click **More info → Run anyway**.
-3. **Smart App Control** (Windows 11) may block the app outright. It has no bypass button: switch it off in **Windows Security → App & browser control → Smart App Control**.
+3. **Smart App Control** (Windows 11) may block the app outright: the installer is not code-signed yet, which is what both warnings are about. There is no bypass button — switch it off in **Windows Security → App & browser control → Smart App Control**.
    - On current builds (24H2 / 25H2 with the March 2026 updates) it can be turned back on later.
    - On older builds the toggle is greyed out and switching it off is permanent.
-   The installer is not code-signed yet; that is what both warnings are about.
 4. Launch **Basking Log** from the Start menu.
 
 The first screen asks for the interface language (English / Russian). Everything else is configured in **Settings**.
