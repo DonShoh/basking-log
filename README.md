@@ -55,7 +55,7 @@ The first screen asks for the interface language (English / Russian). Everything
 
 ## License
 
-Closed-source, proprietary software: the source code is not published in this repository — it hosts release builds and their notes only. All rights reserved, © 2026 Shomakhmud Shoumarov. Full terms: [LICENSE](LICENSE).
+Basking Log is proprietary, closed-source software — **licensed, not sold**. The source code is not published in this repository; it hosts release builds and their notes only. Use of the app is governed by the [EULA](EULA.txt) (© 2026 Shomakhmud Shoumarov); the 0.1.0-beta build stops working after 31 January 2027 (UTC) and is provided without warranty. Third-party components are covered by [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt); Electron and Chromium license texts ship with the installed app.
 
 ## Feedback
 
@@ -118,7 +118,7 @@ Get-FileHash Basking.Log-Setup-0.1.0-beta-x64.exe -Algorithm SHA256
 
 ## Лицензия
 
-Закрытый исходный код: программа проприетарная, исходники не публикуются в этом репозитории — здесь лежат только релизные сборки и примечания к ним. Все права защищены, © 2026 Shomakhmud Shoumarov. Полные условия: [LICENSE](LICENSE).
+Basking Log — проприетарное приложение с закрытым исходным кодом: программа **лицензируется, а не продаётся**. Исходники не публикуются в этом репозитории — здесь лежат только релизные сборки и примечания к ним. Использование приложения регулируется [EULA](EULA.txt) (© 2026 Shomakhmud Shoumarov): сборка 0.1.0-beta перестаёт работать после 31 января 2027 года (UTC) и поставляется без гарантий. Сторонние компоненты описаны в [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt); тексты лицензий Electron и Chromium поставляются вместе с установленным приложением.
 
 ## Обратная связь
 
