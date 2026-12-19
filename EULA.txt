@@ -1,0 +1,102 @@
+BASKING LOG END USER LICENSE AGREEMENT
+
+Copyright (c) 2026 Shomakhmud Shoumarov. All rights reserved.
+
+IMPORTANT: READ THIS AGREEMENT CAREFULLY. By downloading, installing or using
+Basking Log (the "App"), you agree to be bound by this End User License
+Agreement (the "Agreement"). If you do not agree, do not install or use the App.
+
+1. BETA STATUS
+
+   1.1 The App is currently released as a beta version (0.1.0-beta).
+
+   1.2 The beta build stops working after 31 January 2027 (UTC). After that
+       date it will not start and will only show a notice offering a download
+       link for a newer version. Journals, settings and media stored on the
+       Licensee's device are not deleted by this expiry.
+
+   1.3 The beta build is provided without any warranty, to the maximum extent
+       permitted by applicable law, and is subject to Sections 8 and 9 below.
+
+   [REVIEW — FINAL-RELEASE TERMS PLACEHOLDER: replace or complete this Section 1
+   with the terms for the final (non-beta) release before publishing it.]
+
+2. LICENSE GRANT
+
+   Subject to the terms of this Agreement, the Licensor grants the Licensee a
+   limited, non-exclusive, non-transferable, revocable license to install and
+   use the App for personal, non-commercial purposes on devices owned or
+   controlled by the Licensee. This license does not specify or limit a number
+   of devices.
+
+3. LICENSED, NOT SOLD
+
+   The App is licensed, not sold. The Licensor retains all right, title and
+   interest in and to the App, including all intellectual property rights. No
+   rights are granted except as expressly set out in this Agreement.
+
+4. RESTRICTIONS
+
+   The Licensee may not: (a) copy the App, except that the Licensee may make
+   reasonable backup copies for personal use; (b) modify, adapt or create
+   derivative works of the App; (c) reverse engineer, decompile or disassemble
+   the App, except to the extent permitted by applicable law; (d) resell,
+   sublicense, rent, lease, distribute or otherwise transfer the App or any
+   rights in it to any third party; or (e) remove or alter any copyright,
+   license or proprietary notice contained in the App.
+
+5. THIRD-PARTY COMPONENTS
+
+   The App includes third-party components that are subject to their own
+   licenses. Their notices are collected in THIRD_PARTY_LICENSES.txt, which is
+   shipped with the App. The Electron and Chromium license texts are shipped
+   with the installed App as LICENSE.electron.txt and LICENSES.chromium.html.
+   Those licenses govern the respective components and prevail over this
+   Agreement for those components.
+
+6. LOCAL OPERATION AND DATA
+
+   The App works fully locally on the Licensee's device. The Licensor does not
+   collect personal data from the App; journals, settings, photos and clips are
+   stored on the Licensee's device only.
+
+7. TERMINATION
+
+   This Agreement is effective until terminated. The Licensor may terminate
+   this Agreement if the Licensee materially breaches its terms. On termination
+   the Licensee must stop using the App and delete all copies of it.
+
+8. WARRANTY DISCLAIMER
+
+   THE APP IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, TITLE AND NON-INFRINGEMENT. THE LICENSOR
+   DOES NOT WARRANT THAT THE APP WILL BE ERROR-FREE OR UNINTERRUPTED.
+
+9. LIMITATION OF LIABILITY
+
+   TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE LICENSOR SHALL NOT BE
+   LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR PUNITIVE
+   DAMAGES, OR FOR ANY LOSS OF DATA, PROFITS OR USE, ARISING OUT OF OR RELATED
+   TO THE APP OR THIS AGREEMENT. TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE
+   LAW, THE LICENSOR'S TOTAL AGGREGATE LIABILITY UNDER THIS AGREEMENT IS
+   LIMITED TO THE AMOUNT, IF ANY, PAID BY THE LICENSEE FOR THE LICENSE TO THE
+   APP.
+
+10. MANDATORY CONSUMER RIGHTS
+
+    Nothing in this Agreement affects, limits or excludes any mandatory rights
+    the Licensee has under the consumer-protection laws of the Licensee's
+    country of residence.
+
+11. GOVERNING LAW AND DISPUTES
+
+    This Agreement is governed by the laws of the State of New York, USA,
+    without regard to its conflict-of-law rules. The Licensee and the Licensor
+    submit to the exclusive jurisdiction of the state and federal courts
+    located in New York, NY, for any dispute arising out of or relating to this
+    Agreement or the App.
+
+12. CONTACT
+
+    Questions about this Agreement: basking.log.app@gmail.com
