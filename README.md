@@ -49,19 +49,23 @@ The first screen asks for the interface language (English / Russian). Everything
 
 ## Beta notes
 
-- This is an early beta: the build stops working after **31 January 2027** and will ask to download a newer version.
+- This is an early beta: the build stops working after **31 January 2027** (UTC) and shows a window asking to download a newer version. Your journal and media stay in place after updating.
 - Detection is heuristic. It is meant to answer “what is the animal doing right now, roughly”, not to replace your eyes.
 - The installer is unsigned, so Windows may warn — see the install steps above.
 
+## License
+
+Closed-source, proprietary software: the source code is not published in this repository — it hosts release builds and their notes only. All rights reserved, © 2026 Shomakhmud Shoumarov. Full terms: [LICENSE](LICENSE).
+
 ## Feedback
 
-Bugs, ideas and camera models that do not work: <basking.log.app@gmail.com>
-
-Source code is not public yet. This repository hosts release builds and their notes.
+Bugs, ideas and camera models that do not work: [basking.log.app@gmail.com](mailto:basking.log.app@gmail.com)
 
 ---
 
 # По-русски
+
+[Read in English ↑](#basking-log)
 
 Basking Log — локальное настольное приложение для Windows, которое следит за аквариумом с черепахой — или любым другим аквариумом или акватеррариумом — через веб-камеру или IP-камеру и ведёт журнал активности.
 
@@ -96,7 +100,7 @@ Get-FileHash Basking.Log-Setup-0.1.0-beta-x64.exe -Algorithm SHA256
 ## Что умеет приложение
 
 - **Следит за аквариумом.** Разностное сравнение кадров с одной или нескольких камер даёт сигналы движения, видимости и перекрытия — каждое событие в журнале получает оценку уверенности вместо утверждения наверняка.
-- **Понимает зоны.** Полка для басков, вода, место кормления и другие области рисуются для каждой камеры, поэтому в журнале видно, *где* находилось животное, а не только что оно двигалось.
+- **Понимает зоны.** Платформа для сушки (зона «Сушка»), вода, место кормления и другие области рисуются для каждой камеры, поэтому в журнале видно, *где* находилось животное, а не только что оно двигалось.
 - **Ведёт историю.** Сессии с временем начала, длительностью, зоной и уверенностью; экспорт в CSV; автоматические лимиты хранения, чтобы диск не переполнялся.
 - **Сохраняет подтверждения.** Снимок для каждого события и при желании короткий клип.
 - **Записывает уход.** Подмены воды, чистка аквариума и кормление; объём аквариума берётся из профиля питомца.
@@ -108,12 +112,14 @@ Get-FileHash Basking.Log-Setup-0.1.0-beta-x64.exe -Algorithm SHA256
 
 ## Примечания к бете
 
-- Это ранняя бета: сборка перестанет работать после **31 января 2027 года** и предложит скачать новую версию.
+- Это ранняя бета: сборка перестаёт работать после **31 января 2027 года** (UTC) и показывает окно с предложением скачать новую версию. Журнал и медиафайлы при обновлении остаются на месте.
 - Детекция эвристическая. Она отвечает на вопрос «чем животное занимается прямо сейчас примерно», а не заменяет ваши глаза.
 - Установщик не подписан, поэтому Windows может предупреждать — см. шаги установки выше.
+
+## Лицензия
+
+Закрытый исходный код: программа проприетарная, исходники не публикуются в этом репозитории — здесь лежат только релизные сборки и примечания к ним. Все права защищены, © 2026 Shomakhmud Shoumarov. Полные условия: [LICENSE](LICENSE).
 
 ## Обратная связь
 
 Ошибки, идеи и модели камер, которые не работают: [basking.log.app@gmail.com](mailto:basking.log.app@gmail.com)
-
-Исходный код пока не опубликован. В этом репозитории лежат релизные сборки и примечания к ним.
