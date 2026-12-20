@@ -8,7 +8,7 @@ Agreement (the "Agreement"). If you do not agree, do not install or use the App.
 
 1. BETA STATUS
 
-   1.1 The App is currently released as a beta version (0.1.1-beta).
+   1.1 The App is currently released as a beta version (0.1.2-beta).
 
    1.2 The beta build stops working after 31 January 2027 (UTC). After that
        date it will not start and will only show a notice offering a download
