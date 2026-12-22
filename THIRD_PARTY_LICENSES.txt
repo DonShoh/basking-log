@@ -1,7 +1,7 @@
 THIRD-PARTY LICENSES — Basking Log
 
-Application version: 0.1.2-beta
-Generated: 2026-12-20T02:11:02.472Z by scripts/generate-third-party-licenses.mjs
+Application version: 0.1.3-beta
+Generated: 2026-12-22T01:12:48.251Z by scripts/generate-third-party-licenses.mjs
 
 This file lists the third-party software components included in the
 Basking Log build (runtime dependencies and bundled fonts) and their
