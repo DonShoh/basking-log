@@ -10,19 +10,19 @@ No cloud, no account, no telemetry: footage never leaves your network, and the j
 
 ## Download
 
-Latest installer: [Releases](../../releases) → `Basking.Log-Setup-0.1.2-beta-x64.exe`
+Latest installer: [Releases](../../releases) → `Basking.Log-Setup-0.1.3-beta-x64.exe`
 Landing page with the same file: <https://basking-log.shox2498.workers.dev/>
 
 - **Windows 10 / 11, x64.** The installer is per-user and does not need administrator rights.
 - **A camera:** built-in or USB webcam, or an IP camera with an MJPEG / HLS stream (RTSP alone will not play in a browser-based renderer).
-- Installer size: 127,525,364 bytes (about 127 MB).
+- Installer size: 128,819,170 bytes (about 129 MB).
 
 Each release lists the file size and its SHA-256, so the download can be checked:
 
-- SHA-256: `2917cc426a1db86f77ecab892572a8b3efe39069f56ff38d90b0ae59277755ff`
+- SHA-256: `709ca7cad75c7b7e180a2644979c420a9377ffa04c5dac3f17c2a1585e2d6a8c`
 
 ```powershell
-Get-FileHash Basking.Log-Setup-0.1.2-beta-x64.exe -Algorithm SHA256
+Get-FileHash Basking.Log-Setup-0.1.3-beta-x64.exe -Algorithm SHA256
 ```
 
 ## Install
@@ -43,7 +43,7 @@ The first screen asks for the interface language (English / Russian). Everything
 - **Understands zones.** Basking platform, water, feeding spot and other areas are drawn per camera, so the journal says *where* the animal was, not just that it moved.
 - **Keeps a history.** Sessions with start, duration, zone and confidence; CSV export; automatic retention limits so the disk does not fill up.
 - **Saves evidence.** A snapshot for each event, optionally a short clip.
-- **Logs care.** Water changes, tank cleaning and feeding, with the tank volume taken from the pet profile.
+- **Logs care.** Water changes, tank cleaning, feeding, misting and custom care events, with the tank volume taken from the pet profile.
 - **Stays offline.** Cameras are read over your own network; nothing is uploaded anywhere.
 
 ## Where the data lives
@@ -58,7 +58,7 @@ The first screen asks for the interface language (English / Russian). Everything
 
 ## License
 
-Basking Log is proprietary, closed-source software — **licensed, not sold**. The source code is not published in this repository; it hosts release builds and their notes only. Use of the app is governed by the [EULA](EULA.txt) (© 2026 Shomakhmud Shoumarov); the 0.1.2-beta build stops working after 31 January 2027 (UTC) and is provided without warranty. Third-party components are covered by [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt); Electron and Chromium license texts ship with the installed app.
+Basking Log is proprietary, closed-source software — **licensed, not sold**. The source code is not published in this repository; it hosts release builds and their notes only. Use of the app is governed by the [EULA](EULA.txt) (© 2026 Shomakhmud Shoumarov); the 0.1.3-beta build stops working after 31 January 2027 (UTC) and is provided without warranty. Third-party components are covered by [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt); Electron and Chromium license texts ship with the installed app.
 
 ## Feedback
 
@@ -76,19 +76,19 @@ Basking Log — локальное настольное приложение д�
 
 ## Загрузка
 
-Последний установщик: [Releases](../../releases) → `Basking.Log-Setup-0.1.2-beta-x64.exe`
+Последний установщик: [Releases](../../releases) → `Basking.Log-Setup-0.1.3-beta-x64.exe`
 Страница загрузки с тем же файлом: <https://basking-log.shox2498.workers.dev/>
 
 - **Windows 10 / 11, x64.** Установщик ставится для текущего пользователя и не требует прав администратора.
 - **Камера:** встроенная или USB-веб-камера либо IP-камера с потоком MJPEG / HLS (один RTSP в браузерном движке не воспроизводится).
-- Размер установщика: 127 525 364 байт (около 127 МБ).
+- Размер установщика: 128 819 170 байт (около 129 МБ).
 
 В каждом релизе указаны размер файла и его SHA-256, чтобы скачанное можно было проверить:
 
-- SHA-256: `2917cc426a1db86f77ecab892572a8b3efe39069f56ff38d90b0ae59277755ff`
+- SHA-256: `709ca7cad75c7b7e180a2644979c420a9377ffa04c5dac3f17c2a1585e2d6a8c`
 
 ```powershell
-Get-FileHash Basking.Log-Setup-0.1.2-beta-x64.exe -Algorithm SHA256
+Get-FileHash Basking.Log-Setup-0.1.3-beta-x64.exe -Algorithm SHA256
 ```
 
 ## Установка
@@ -109,7 +109,7 @@ Get-FileHash Basking.Log-Setup-0.1.2-beta-x64.exe -Algorithm SHA256
 - **Понимает зоны.** Платформа для сушки (зона «Сушка»), вода, место кормления и другие области рисуются для каждой камеры, поэтому в журнале видно, *где* находилось животное, а не только что оно двигалось.
 - **Ведёт историю.** Сессии с временем начала, длительностью, зоной и уверенностью; экспорт в CSV; автоматические лимиты хранения, чтобы диск не переполнялся.
 - **Сохраняет подтверждения.** Снимок для каждого события и при желании короткий клип.
-- **Записывает уход.** Подмены воды, чистка аквариума и кормление; объём аквариума берётся из профиля питомца.
+- **Записывает уход.** Подмены воды, чистка аквариума, кормление, опрыскивание и свои события ухода; объём аквариума берётся из профиля питомца.
 - **Работает офлайн.** Камеры читаются через вашу собственную сеть; ничего никуда не загружается.
 
 ## Где хранятся данные
@@ -124,7 +124,7 @@ Get-FileHash Basking.Log-Setup-0.1.2-beta-x64.exe -Algorithm SHA256
 
 ## Лицензия
 
-Basking Log — проприетарное приложение с закрытым исходным кодом: программа **лицензируется, а не продаётся**. Исходники не публикуются в этом репозитории — здесь лежат только релизные сборки и примечания к ним. Использование приложения регулируется [EULA](EULA.txt) (© 2026 Shomakhmud Shoumarov): сборка 0.1.2-beta перестаёт работать после 31 января 2027 года (UTC) и поставляется без гарантий. Сторонние компоненты описаны в [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt); тексты лицензий Electron и Chromium поставляются вместе с установленным приложением.
+Basking Log — проприетарное приложение с закрытым исходным кодом: программа **лицензируется, а не продаётся**. Исходники не публикуются в этом репозитории — здесь лежат только релизные сборки и примечания к ним. Использование приложения регулируется [EULA](EULA.txt) (© 2026 Shomakhmud Shoumarov): сборка 0.1.3-beta перестаёт работать после 31 января 2027 года (UTC) и поставляется без гарантий. Сторонние компоненты описаны в [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt); тексты лицензий Electron и Chromium поставляются вместе с установленным приложением.
 
 ## Обратная связь
 
