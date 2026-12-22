@@ -15,11 +15,11 @@ Landing page with the same file: <https://basking-log.shox2498.workers.dev/>
 
 - **Windows 10 / 11, x64.** The installer is per-user and does not need administrator rights.
 - **A camera:** built-in or USB webcam, or an IP camera with an MJPEG / HLS stream (RTSP alone will not play in a browser-based renderer).
-- Installer size: 128,819,170 bytes (about 129 MB).
+- Installer size: 128,819,212 bytes (about 129 MB).
 
 Each release lists the file size and its SHA-256, so the download can be checked:
 
-- SHA-256: `709ca7cad75c7b7e180a2644979c420a9377ffa04c5dac3f17c2a1585e2d6a8c`
+- SHA-256: `c3cc9275e42cd64dfba1380b6669668f6428234c782221e97a8a0156af48c9d4`
 
 ```powershell
 Get-FileHash Basking.Log-Setup-0.1.3-beta-x64.exe -Algorithm SHA256
@@ -52,13 +52,13 @@ The first screen asks for the interface language (English / Russian). Everything
 
 ## Beta notes
 
-- This is an early beta: the build stops working after **31 January 2027** (UTC) and shows a window asking to download a newer version. Your journal and media stay in place after updating.
+- This is an early beta: the build stops working after **30 April 2027** (UTC) and shows a window asking to download a newer version. Your journal and media stay in place after updating.
 - Detection is heuristic. It is meant to answer “what is the animal doing right now, roughly”, not to replace your eyes.
 - The installer is unsigned, so Windows may warn — see the install steps above.
 
 ## License
 
-Basking Log is proprietary, closed-source software — **licensed, not sold**. The source code is not published in this repository; it hosts release builds and their notes only. Use of the app is governed by the [EULA](EULA.txt) (© 2026 Shomakhmud Shoumarov); the 0.1.3-beta build stops working after 31 January 2027 (UTC) and is provided without warranty. Third-party components are covered by [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt); Electron and Chromium license texts ship with the installed app.
+Basking Log is proprietary, closed-source software — **licensed, not sold**. The source code is not published in this repository; it hosts release builds and their notes only. Use of the app is governed by the [EULA](EULA.txt) (© 2026 Shomakhmud Shoumarov); the 0.1.3-beta build stops working after 30 April 2027 (UTC) and is provided without warranty. Third-party components are covered by [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt); Electron and Chromium license texts ship with the installed app.
 
 ## Feedback
 
@@ -81,11 +81,11 @@ Basking Log — локальное настольное приложение д�
 
 - **Windows 10 / 11, x64.** Установщик ставится для текущего пользователя и не требует прав администратора.
 - **Камера:** встроенная или USB-веб-камера либо IP-камера с потоком MJPEG / HLS (один RTSP в браузерном движке не воспроизводится).
-- Размер установщика: 128 819 170 байт (около 129 МБ).
+- Размер установщика: 128 819 212 байт (около 129 МБ).
 
 В каждом релизе указаны размер файла и его SHA-256, чтобы скачанное можно было проверить:
 
-- SHA-256: `709ca7cad75c7b7e180a2644979c420a9377ffa04c5dac3f17c2a1585e2d6a8c`
+- SHA-256: `c3cc9275e42cd64dfba1380b6669668f6428234c782221e97a8a0156af48c9d4`
 
 ```powershell
 Get-FileHash Basking.Log-Setup-0.1.3-beta-x64.exe -Algorithm SHA256
@@ -118,13 +118,13 @@ Get-FileHash Basking.Log-Setup-0.1.3-beta-x64.exe -Algorithm SHA256
 
 ## Примечания к бете
 
-- Это ранняя бета: сборка перестаёт работать после **31 января 2027 года** (UTC) и показывает окно с предложением скачать новую версию. Журнал и медиафайлы при обновлении остаются на месте.
+- Это ранняя бета: сборка перестаёт работать после **30 апреля 2027 года** (UTC) и показывает окно с предложением скачать новую версию. Журнал и медиафайлы при обновлении остаются на месте.
 - Детекция эвристическая. Она отвечает на вопрос «чем животное занимается прямо сейчас примерно», а не заменяет ваши глаза.
 - Установщик не подписан, поэтому Windows может предупреждать — см. шаги установки выше.
 
 ## Лицензия
 
-Basking Log — проприетарное приложение с закрытым исходным кодом: программа **лицензируется, а не продаётся**. Исходники не публикуются в этом репозитории — здесь лежат только релизные сборки и примечания к ним. Использование приложения регулируется [EULA](EULA.txt) (© 2026 Shomakhmud Shoumarov): сборка 0.1.3-beta перестаёт работать после 31 января 2027 года (UTC) и поставляется без гарантий. Сторонние компоненты описаны в [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt); тексты лицензий Electron и Chromium поставляются вместе с установленным приложением.
+Basking Log — проприетарное приложение с закрытым исходным кодом: программа **лицензируется, а не продаётся**. Исходники не публикуются в этом репозитории — здесь лежат только релизные сборки и примечания к ним. Использование приложения регулируется [EULA](EULA.txt) (© 2026 Shomakhmud Shoumarov): сборка 0.1.3-beta перестаёт работать после 30 апреля 2027 года (UTC) и поставляется без гарантий. Сторонние компоненты описаны в [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt); тексты лицензий Electron и Chromium поставляются вместе с установленным приложением.
 
 ## Обратная связь
 
