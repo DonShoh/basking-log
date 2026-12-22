@@ -10,7 +10,7 @@ Agreement (the "Agreement"). If you do not agree, do not install or use the App.
 
    1.1 The App is currently released as a beta version (0.1.3-beta).
 
-   1.2 The beta build stops working after 31 January 2027 (UTC). After that
+   1.2 The beta build stops working after 30 April 2027 (UTC). After that
        date it will not start and will only show a notice offering a download
        link for a newer version. Journals, settings and media stored on the
        Licensee's device are not deleted by this expiry.
